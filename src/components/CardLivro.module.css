@@ -1,0 +1,5 @@
+.card { width: 240px; padding: 16px; background-color: #fff; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+.imagem { width: 100%; border-radius: 4px; margin-bottom: 12px; }
+.titulo { margin-bottom: 4px; }
+.autor { color: #555; font-style: italic; margin-bottom: 8px; }
+.generos { margin-top: 8px; padding-left: 18px; }
